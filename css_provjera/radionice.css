@@ -11,6 +11,7 @@ header {
     color: white;
     text-align: center;
     margin: auto;
+    padding: 2%;
     /*1. margin promijenjen u auto;*/
 }
 
@@ -108,4 +109,10 @@ footer a {
 
 article > h3{
     color: #e76f51;
+    margin: 10px;
+}
+
+section > p{
+    border-left: 4px solid #2a9d8f;
+    padding-left: 12px;
 }
