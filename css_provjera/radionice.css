@@ -10,11 +10,12 @@ header {
     background-color: #2a9d8f;
     color: white;
     text-align: center;
-    /*1. maknut margin: 30px 20px;*/
+    margin: auto;
+    /*1. margin promijenjen u auto;*/
 }
 
 header h1 {
-    margin: 2;/*Dodana margina*/
+    margin: 0;
     font-size: 38px;
 }
 
@@ -41,18 +42,18 @@ nav > p > a { /*4. dodano > p >*/
 }
 
 main {
-
     max-width: 700px;
-    margin: auto;
+    margin: auto; /*5. Promijenjen margin u auto*/
     padding: 0 20px;
 }
 
-h2 h3 {
+h2,#prijava > h3{
     font-family: Georgia, serif;
     color: #264653;
 }
+/*7. Dodan section prominjen h2 h3 u h2,#prijava > h3*/
 
-.obavijest {
+#obavijest { /*6. Promijenjena . u #*/
     background-color: #ffe8a3;
     border: 2px solid #e9b949;
     padding: 10px 20px;
@@ -63,10 +64,12 @@ h2 h3 {
 article {
     background-color: white;
     border: 1px #d9d4c7;
+    border-style: solid;/*8.dodan border style*/
     border-left: 6px solid #e9c46a;
     border-radius: 10px;
     padding: 15px 25px;
     padding-bottom: 20px;
+    margin-top: 10px;/*9. Dodan margin top*/
 }
 
 .termin {
@@ -78,7 +81,7 @@ article {
     background-color: #2a9d8f;
     color: white;
     font-weight: bold;
-    padding: 12px 3px;
+    padding: 3px 12px; /*10. Zamijenjeno vrijednosti za height i width*/
     border-radius: 20px;
 }
 
@@ -87,7 +90,7 @@ article {
     text-decoration: line-through;
 }
 
-a[target="blank"] {
+a[target^="_blank"] {/*11. dodan znak ^=*/
     color: #e76f51;
     font-weight: bold;
 }
@@ -101,4 +104,8 @@ footer {
 
 footer a {
     color: #2a9d8f;
+}
+
+article > h3{
+    color: #e76f51;
 }
